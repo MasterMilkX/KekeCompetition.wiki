@@ -11,19 +11,19 @@ Each level in the level set is placed in the evaluation table as its own row. Th
 * *Status* - the current evalaution status for the level based on the agent. They can have the following status:
     * *[ - ] (blank)* - the level has not been attempted to be solved by the agent 
     
-    <img src='md_imgs/unsolved_level.png' width='800px' height='30px'>
+    <img src='https://github.com/MasterMilkX/KekeCompetition/blob/main/Keke_JS/md_imgs/unsolved_level.png' width='800px' height='30px'>
     
     * *[ SOLVED! ]* - the level was successfully solved by the agent and a solution was produced
      
-    <img src='md_imgs/solved_level.png' width='800px' height='30px'>
+    <img src='https://github.com/MasterMilkX/KekeCompetition/blob/main/Keke_JS/md_imgs/solved_level.png' width='800px' height='30px'>
     
     * *[ SOLVING... ]* - the agent is currently attempting to solve the level
    
-    <img src='md_imgs/cur_solving_level.png' width='800px' height='30px'>
+    <img src='https://github.com/MasterMilkX/KekeCompetition/blob/main/Keke_JS/md_imgs/cur_solving_level.png' width='800px' height='30px'>
     
     * *[ MAXED! ]* - the agent was unable to solve the level within the given iterations or time limit
     
-    <img src='md_imgs/maxed_level.png' width='800px' height='30px'>
+    <img src='https://github.com/MasterMilkX/KekeCompetition/blob/main/Keke_JS/md_imgs/maxed_level.png' width='800px' height='30px'>
     
 * *Time* - time taken by the agent (in s) to solve the level
 * *Iterations* - number of iterations (call to agent's `step()` function) to solve the level
