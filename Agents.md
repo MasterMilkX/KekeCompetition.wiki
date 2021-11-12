@@ -31,4 +31,4 @@
 5. Click the **'Reset all levels'** button to delete the saved reports for this agent on this level set 
 
 
-<img src='https://github.com/MasterMilkX/KekeCompetition/tree/main/Keke_JS/md_imgs/run_agent_tut.png' width='20%'>
+<img src='https://github.com/MasterMilkX/KekeCompetition/blob/main/Keke_JS/md_imgs/run_agent_tut.png' width='20%'>
