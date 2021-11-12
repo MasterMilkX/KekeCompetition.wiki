@@ -13,3 +13,31 @@ The following helper functions can be accessed by the agents via this NodeJS mod
 | getGamestate | - | state (object)| Returns the global game state |
 | clearLevel   | state *(object)* | - | Resets the global game state to the passed input state |
 | nextMove     | action *(str)*<br>state *(object)* | state *(object)*<br>win (bool) | Returns the resulting game state and win condition after an action has been taken on the input game state |
+
+
+#### Map conversion functions
+| Name | Inputs | Outputs | Description |
+| ------ | ------ | ------ | ------ |
+| parseMap | ascii_map *(str)* | 2d character map *(2d array)* | Turns the string version of the map to a 2d character array | 
+| map2Str | 2d character map *(2d array)* | ascii_map *(str)* | Turns the 2d character array version of the map to a string |
+| doubleMap2Str | o map *(2d array)*<br>b map *(2d array)* | ascii_map *(str)* | Turns the object and background map interactable maps interpreted by the simulator into a combined ascii map |
+| splitMap | 2d character map *(str)* | o map *(2d array)*<br>b map *(2d array)* | Splits the 2d character map into the object (interactable) and background (non-interactable) 2d maps |
+| getMapKey | - | map key *(dict)* | Returns dictionary of map ascii characters to the sprite object name |
+
+
+#### State Interpretation
+| Name | Inputs | Outputs | Description |
+| ------ | ------ | ------ | ------ |
+| assignMapObjs | state *(obj*) | - | Assigns the text characters on the map as objects definitions stored in the state |
+| interpretRules | state *(obj)* | - | Parses any rule changes and updates the objects with the properties defined (ex. 'FLAG-is-KILL' -> all flag objects will become part of the 'killers' set |
+
+
+#### Solution conversion functions
+| Name | Inputs | Outputs | Description |
+| ------ | ------ | ------ | ------ |
+| miniSol | solution *(list str)* | solution *(str)* | Returns solution in minimized form (first characters only) as a single string |
+| transSol | solution *(str)* | solution *(list str)* | Returns string abbreviated solution to full text list of actions |
+
+
+
+
