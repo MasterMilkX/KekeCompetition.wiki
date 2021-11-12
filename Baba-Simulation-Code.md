@@ -1,5 +1,7 @@
 # JS Simulator
 
+
+### Description 
 The Baba is You simulator code is defined in [simulation.js](https://github.com/MasterMilkX/KekeCompetition/blob/main/Keke_JS/js/simulation.js). This is the same simulation code that runs the game for the Baba is Y'all website.
 ---
 ### Function definitions
