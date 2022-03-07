@@ -16,7 +16,7 @@ The following helper functions can be accessed by the agents via this NodeJS mod
 | getGamestate | - | state (object)| Returns the global game state |
 | clearLevel   | state *(object)* | - | Resets all the values in a game state |
 | setState     | state *(object)*<br>ascii_map *(str)* | - | resets a state to a given ascii map |
-| newState     | ascii_map *(str)* | state *(obj)* | returns a new state object based on a given ascii map |
+| newState     | 2d character map *(2d array)* | state *(obj)* | returns a new state object based on a given ascii map |
 | showState     | state *(object)* | ascii_map *(str)* | Returns a string format of the state passed |
 
 
