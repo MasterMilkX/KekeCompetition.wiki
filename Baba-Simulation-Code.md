@@ -35,7 +35,7 @@ The following helper functions can be accessed by the agents via this NodeJS mod
 | ------ | ------ | ------ | ------ |
 | assignMapObjs | state *(obj*) | - | Assigns the text characters on the map as objects definitions stored in the state |
 | interpretRules | state *(obj)* | - | Parses any rule changes and updates the objects with the properties defined (ex. 'FLAG-is-KILL' -> all flag objects will become part of the 'killers' set |
-| nextMove     | action *(str)*<br>state *(object)* | state *(object)*<br>win (bool) | Returns the resulting game state and win condition after an action has been taken on the input game state |
+| nextMove     | action *(str)*<br>state *(object)* | 'next_state' *(object)*<br>'win' (bool) | Returns the resulting game state and win condition after an action has been taken on the input game state |
 
 
 #### Solution conversion functions
