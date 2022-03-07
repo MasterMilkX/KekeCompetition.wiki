@@ -14,8 +14,10 @@ The following helper functions can be accessed by the agents via this NodeJS mod
 | ------ | ------ | ------ | ------ |
 | setupLevel   | ascii_map *(str)* | - | Sets up the initial global game state based on the ascii map of the level passed |
 | getGamestate | - | state (object)| Returns the global game state |
-| clearLevel   | state *(object)* | - | Resets the global game state to the passed input state |
-| nextMove     | action *(str)*<br>state *(object)* | state *(object)*<br>win (bool) | Returns the resulting game state and win condition after an action has been taken on the input game state |
+| clearLevel   | state *(object)* | - | Resets all the values in a game state |
+| setState     | state *(object)*<br>ascii_map *(str)* | - | resets a state to a given ascii map |
+| newState     | ascii_map *(str)* | state *(obj)* | returns a new state object based on a given ascii map |
+| showState     | state *(object)* | ascii_map *(str)* | Returns a string format of the state passed |
 
 
 #### Map conversion functions
@@ -33,6 +35,7 @@ The following helper functions can be accessed by the agents via this NodeJS mod
 | ------ | ------ | ------ | ------ |
 | assignMapObjs | state *(obj*) | - | Assigns the text characters on the map as objects definitions stored in the state |
 | interpretRules | state *(obj)* | - | Parses any rule changes and updates the objects with the properties defined (ex. 'FLAG-is-KILL' -> all flag objects will become part of the 'killers' set |
+| nextMove     | action *(str)*<br>state *(object)* | state *(object)*<br>win (bool) | Returns the resulting game state and win condition after an action has been taken on the input game state |
 
 
 #### Solution conversion functions
