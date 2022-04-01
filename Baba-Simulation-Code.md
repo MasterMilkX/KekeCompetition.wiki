@@ -23,8 +23,8 @@ These properties make up the state object for the Baba is You simulation map. Th
 | killers | *(array of objects [x,y])* | All objects with the 'IS-KILL' rule attributed on the map |
 | sinkers | *(array of objects [x,y])* | All objects with the 'IS-SINK' rule attributed on the map |
 | featured | *(array of objects [x,y])* | All objects with the 'IS-HOT' or 'IS-MELT' rule attributed on the map |
-| overlaps | *(array of objects [x,y])* | All objects currently overlapping another object on the map |
-| unoverlaps | *(array of objects [x,y])* | All objects currently NOT overlapping another object on the map |
+| overlaps | *(array of objects [x,y])* | All objects capable of being overlapped by another object on the map |
+| unoverlaps | *(array of objects [x,y])* | All objects that CANNOT be overlapped by another object on the map |
 
 
 
